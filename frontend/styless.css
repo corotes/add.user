@@ -1,0 +1,35 @@
+* {
+    font-family: system-ui, sans-serif;
+}
+
+body{
+    background: #f4f6f4;
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.card{
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 1);
+}
+button {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #4338ca;
+}
+
+#mrg {
+    margin-top: 1rem;
+    color: #059669;
+    font-weight: bold;
+}
